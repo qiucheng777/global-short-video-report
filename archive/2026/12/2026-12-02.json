@@ -1,0 +1,320 @@
+{
+  "updated_at": "2026-12-02 14:38",
+  "kpis": {
+    "top_category": "生活反差",
+    "top_category_note": "按当日公开趋势信号出现频次",
+    "focus_platform": "TikTok",
+    "high_potential": "3 个",
+    "data_status": "公开RSS（未配置YouTube API）"
+  },
+  "summary": [
+    "V5 已启用自动去重、失败重试、缩略图、公开指标字段以及周期汇总。",
+    "配置 YOUTUBE_API_KEY 后，YouTube 条目将使用官方 Data API 获取公开视频标题、频道、发布时间、播放量、点赞量、评论量与缩略图。",
+    "其他平台仍使用公开网页和 RSS 趋势信号；无法核验时明确标注，不冒充平台官方全量排行榜。"
+  ],
+  "global_top10": [
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "he waits outside prison gates for this 🥲 - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcDZfUUxXb0JoMjFiSi15dS1nSzFTUmVERU9NTVAtcTl6UXljVVM4SzlSbmNwQ0xrUWczRUg1RzBFc0Nta243bjFEV0szb1V1TndzaTM4aG4xNXRiVS1nck5JYzhJMVhrekxZeA?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 01 Dec 2026 08:18:30 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Chat am I gonna be ok 🤔 - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEMzlkSVFLdUlNUnlnT1NZV2M0UWJiX1hRU1lCVUtveHRucnNSWnE4Mklmd0g3T1NENTNXNFhONlRRd013dEU4U3lKdVYxUTdfS2pxU3RLZ0JDYkVNeUg0b2xNRjFCakpFOHdMcWFn?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 01 Dec 2026 01:28:12 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Goodbye Fortnite🥺💔#fyp #viral #asianjeff #fortnite - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qVWItblJvYnN0a0taVXJ3OWg3bzJHSlpaQUJCelFuNk9ma29Fa0g2YnhubTVBaGZ4aDlHdmxIdkxhNFBvVTE2Ri1La2psNzlDWVR4RHdNU2pQdFhOVkN6b3JwdmxWUU5MTks3eWZMLWYxZw?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 02 Dec 2026 00:40:14 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "The Stars Align Tour was truly a life changing experience. Thank you to everyone who came to a show, sang, screamed, cried and gave Frey and",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvQTdOY3VwLTRhZm03WG5YdVJqOEV1RWE2WXEyMVJlSXNfc182ZHE1SmdjZjB4aUtGRlBmZTNidnZCYUFPVHo4OVZSV0ZQaEpDODlKTDFKVUIxVU1UVTZsN3lGMWdUR1dzblhyeW5R?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 01 Dec 2026 20:27:44 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "@Samantha Hanratty explains why she wants to stay all natural #samanthahanratty #botox #actress #zachsangshow #fyp - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ueWFYVG5nOXhGSTAtUGVIZTdIdUhFT3FhZlI4Q19DUzJ5U3gzQ2o0NDZ3dWc0LVJvMFVBZ2IzMDVpRTNsb1hhQ1QtcVRQX3BxVVpTNF9aOU43RG1jSDdHaGlPcngyWFNMR1h0MlpZTQ?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 01 Dec 2026 02:58:07 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Based on true life story 😩💔💙 #afroblueries #viral #foryou - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55cUd3d0IydnNEMkgwMGJuM1A4bVF2MmRmT2xFclBUa0RsUnhxRVFmUlZYZktOV3dfNVdqSUJYbHVUNi1KMW96aGZzWVpHZ3FEcUtZczVCT29Nd0hFMkZRUmpGUEU4U3ZnTlgtb3pTVQ?oc=5",
+      "thumbnail": "",
+      "published": "Sun, 12 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "The greatest perk of my divorce, free subs for life. #eatwithme #cometoworkwithme #jimmyjohns #spendthedaywithme #lunchtime - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNWHV2TzNVaTlTZU92aVRSOUN0QXR4SGJLay1GOG15WXN2QnFPYU9ZSlZOQ3lHeEpGZnBiRFpweV9fajVadHNNX3VmcF9fS0R6ZHpyblpRbjRkZHBMNG04Y2MtdEZSS3YtSnRnSDM3NmxYSzNXakR5a0xfZmtGUlp6TXFCVDZ4MVFEZURnQklFR3FldG9yQmlPblJkdWxVTy1RZ2x0Y0RTSXBPTXJQelJEazJCTzFPcHc0Qm5NdFpnYVpUZzFjclhjQTZDVXo3VmdwNl81VlU1S0I4STZDN2wtaW5LbGFzVmRCZE0yTmVhUmRINl93YVh2azJpWDBlVy1pb1gwMzdBdGFMN0dxNm1SV1JOQVpvVTJlT3paWmdSNVYydi16MnJIME5MUkFReUNseFpNeUNUUE4yd19pY2pacFMwYW5ySnY4NU9MUXdGUXlQc1V5T2RnYW4tYUdoQjc2ZVNCQU81azRvVVdBelk1SHBwVzYteFpqNGY1aTBuVmlnRXhwTm5IeEk0czlnMklzakQ0TnY0bnNJcl9UeHdWU0dyY3pYS0VRMFkxZlo1a3J1YlJrQmx3Qw?oc=5",
+      "thumbnail": "",
+      "published": "Mon, 23 Nov 2026 00:21:21 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "@sara kicks off her shoes and chats with us about her life before her viral moments 💪 check out the full episode on YouTube 📺 - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XcTgyOGE2SkNjSC1ONzV5czFsYmxFa25ISVdHOFctSm5XN0lKRkY3SjlGem5Qa1RrOVQ2d1pYY0xJZFhHb2hPemRnQS1IeXpIeWhoSkVBX2hIVmw3ZUhWMkw3bHNabTA3VFE?oc=5",
+      "thumbnail": "",
+      "published": "Thu, 21 May 2026 07:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "挑战",
+      "title": "I’m a LITTLE bit surprised 😳 #fyp #trend - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "连续剧结构 + 悬念",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrNW5vdGpuaE5WYmliOVhqSm8zR3Fta09PZDJyOGlFamVpaWVrZWlwUE1QbzJJOFZXNWtUSWtuM201cjZQMzNVM2RJQm5HTHZaVDd2OWQ1TU41UHo4YlBnem9MYVhlRzBGc2pMRmVXclE?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "挑战",
+      "title": "Day 12!! 👀 - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "连续剧结构 + 悬念",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51RUEtTVpMLXhrenNGcElaMjJIMldBZmpual9mTHpacUFHTmdSb1ZCZmNjdEltYkNwdi1iMmNPQXJXNTNDZHlNVnRBU1IzTDEyQlNWVm10ai1oUS1kZEM5N09VMGREenF4NGxhVENPcFd0SzA?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 01 Dec 2026 19:17:53 GMT"
+    }
+  ],
+  "china_top10": [
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "Douyin Learn more - 抖音 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RN2x5elB4ZHliZEVJcnFCSkhXMTdmUjNEbWk1bnpIWXZoR05xWm1wTkJlVlg4YjUzZHA3ZDdlcm9LUmJKMHc?oc=5",
+      "thumbnail": "",
+      "published": "Sat, 24 May 2025 19:24:50 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "- 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDFXOEhsRElmZjQ2TnIxTkM3a3dCMUI3U2h1clBCVmJ4TnNTT09rRFNyWXpqaEhaa1hJY3p4cEFDWHdRMC0yRHlhLVcyTXozYlFEeHplLWVQMk5xcGlMdVloMHVIcWNwRF9rT0gtenlfOF9aOXpuWUFSUXJVQ2h0MkNPMVNVa2VweVBrTk94R3poaTF2WjJGWDRsbXN2VXVBRF8xM1ZWaG90T1BU?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 21 May 2025 08:35:53 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "Veo3切玻璃提示词教程 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BVkhFeHJCc1hlV1hTUnU5Yml5YkxObDFrX01KMV8yRVNseG5vb1RWV2N3UlVqMjI5RzVZaWg1Q2pKeGs1bjdIOEM3QXJ5aFBJVndwTmc4bVVsOG9talE?oc=5",
+      "thumbnail": "",
+      "published": "Mon, 23 Jun 2025 08:31:33 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "runwayml功能 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40cHNWcVJ1SWFWMUxVeDdGbzA3T2p5LTROQmNZWkpKdzkxRmRJOUNGQmtRQ3dTNHBqbE4xSDRnVy1jeUFyM0lyMk9FbjQxbF8zOHREUFFUSnRKa19iNVE?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 29 Nov 2023 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "iielevenlabs能说中文吗 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qc1NYQm9wSjVWOHlxc0JRZHlQUXd2b0JaU2xYbS1tSXd5S01JMUllNjZ6TF9LUGJZeWxTWEdHOE5lQ1hheWg1eWNRQTR6ZmZkNHlqZzMwZHhCbkJILUE?oc=5",
+      "thumbnail": "",
+      "published": "Thu, 11 Apr 2024 07:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "leonardo ai教程 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYdEZURlh1TktjeEVMTkxkZlpJT1RCelVhWkVJNG1wZXZQbW9mTjVsNHRCN2E0X24tZmExanZud0d4YnRQdzl4cS1YQWUyaFRPaGtNVkRXMFJKQmh3U2c?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 18 Oct 2023 02:59:27 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "如何调用自定义模型的api - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82bGZ1bWhNdjlvYmw0aFJtU29Vakk0Y1NoSnFJM3BEV29NUlFEc3oxLURBV3lHaDJjUnN0Q2hXeTFyLW9WQ1B2alBWSzZLQ243NHgzVm1GdWxfN2k0Nmc?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 14 Nov 2023 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "情绪共鸣",
+      "title": "15根意大利面搭高塔方法 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "强代入 + 留白",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Xc1BUVUVaOHk4RXZZWWVHYTN0UnlVREFVOGpkMHdUQUhwNUx5VnZtNU1idHlvQ093bjNlWjZpbXd2V1FFazJHbU5Iejk5MkI5MHN6blNta0ltQXB5N0E?oc=5",
+      "thumbnail": "",
+      "published": "Mon, 22 Apr 2024 03:39:49 GMT"
+    },
+    {
+      "platform": "快手",
+      "category": "真实生活",
+      "title": "KuaiShou English Website - 快手",
+      "source": "快手",
+      "signal": "近期公开网页/RSS提及",
+      "why": "人物关系 + 真实记录",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE90Z3UwV0N6QVYwNTRoRXZjVE12ZnBKWnNka1RZZzIwSU5YNVFYZUVDX1kzUkpidVhxYTBwRzRULUU?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 06 Nov 2020 06:56:38 GMT"
+    },
+    {
+      "platform": "B站",
+      "category": "知识科普",
+      "title": "88集带英文字幕科普系列Brainpop_哔哩哔哩 - Bilibili",
+      "source": "Bilibili",
+      "signal": "近期公开网页/RSS提及",
+      "why": "反常识 + 高信息密度",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Da3pRc0ZLRjBmSWpoRU5vc3ZzN0xXS3JWWmM3YVVBdGdHNmtEVzBGM01YQlpJNTl3VDEwZlkwa0kxeWYtbVBYdTQ0RkhOSWs2NTJieXpKYw?oc=5",
+      "thumbnail": "",
+      "published": "Sun, 01 May 2022 07:00:00 GMT"
+    }
+  ],
+  "ideas": [
+    {
+      "title": "同一选题的中外双版本实验",
+      "hook": "同一个故事，为什么中国版和海外版要用两种开头？",
+      "script": "海外版先展示结果和视觉冲击；中国版加入人物关系、情绪铺垫和结尾反转。",
+      "caption": "同一个选题，为什么中外平台要拍成两个版本？",
+      "tags": "#短视频运营 #内容出海 #爆款拆解"
+    },
+    {
+      "title": "30秒判断短视频是否值得拍",
+      "hook": "别先看点赞，先看三个结构信号。",
+      "script": "第一看前三秒冲突；第二看每五秒新信息；第三看结尾是否自然引导评论、收藏或转发。",
+      "caption": "一个视频值不值得拍，30秒判断",
+      "tags": "#短视频脚本 #内容创作 #运营干货"
+    },
+    {
+      "title": "四台设备组成24小时AI工作站",
+      "hook": "Mac、Windows、iPad和手机，怎样不再各自闲置？",
+      "script": "Mac负责创作，Windows负责自动化，iPad负责监控，手机负责采集、通知与审批。",
+      "caption": "四台设备，组成一套24小时AI系统",
+      "tags": "#AI工作流 #效率工具 #数字生活"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "YouTube Shorts 重点账号",
+      "status": "等待配置频道ID后自动监控更新频率、播放量和主题变化。",
+      "action": "在 config/competitors.json 填入频道ID。"
+    },
+    {
+      "name": "TikTok / Instagram 重点账号",
+      "status": "公开数据源不足时仅记录公开网页信号。",
+      "action": "接入官方API或合法第三方数据服务。"
+    },
+    {
+      "name": "抖音 / 快手 / B站",
+      "status": "B站可逐步接入公开视频数据；抖音、快手需合规数据源。",
+      "action": "先配置公开账号清单与人工核验规则。"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "制作 1 条中外双版本短视频",
+      "detail": "同一素材分别采用“结果先行”和“情绪铺垫”两种结构，测试完播率差异。"
+    },
+    {
+      "title": "复盘今日 Top 3 赛道",
+      "detail": "记录前三秒钩子、镜头切换频率、结尾互动方式并形成模板。"
+    },
+    {
+      "title": "更新竞品账号清单",
+      "detail": "新增至少 3 个值得长期监控的国内外账号。"
+    }
+  ],
+  "archive": [],
+  "period_reports": {
+    "本周": "近7日高频方向：生活反差、AI效率、知识科普。重点观察持续出现且公开指标可验证的内容。",
+    "本月": "近30日主要趋势集中在：生活反差、AI效率、知识科普。优先制作可跨平台改编的选题。",
+    "本季度": "季度方向以 生活反差、AI效率、知识科普 为主。连续剧、前后对比和高信息密度内容更具复用价值。",
+    "本年度": "年度趋势显示，生活反差、AI效率、知识科普 持续获得关注；真实体验与可信结果比单纯工具展示更重要。"
+  }
+}
