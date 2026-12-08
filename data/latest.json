@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 00:08",
+  "updated_at": "2026-12-08 05:50",
   "kpis": {
     "top_category": "生活反差",
     "top_category_note": "按当日公开趋势信号出现频次",
@@ -16,6 +16,18 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
+      "title": "How TikTok recommends content - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnFtdzlSWUxDOTVYVFpjbEgyMWdtRVJnVkkxa3YxYmxiUl84Yi1fakpUeXdUeWl6MmEzb01NdzBjenk3bWlGd1FtcHh3SjhKMnVyaGxQWC1RX1NqSl9oZUZjaGp1dXRqZm9NZjJkbEh4T0hXS0VOSGFnOWplV19wWlBTbXR3VTViWS1sckREdEJHMjg?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 07 Jul 2023 00:46:15 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
       "title": "TikTok effect house - TikTok effect house",
       "source": "TikTok effect house",
       "signal": "近期公开网页/RSS提及",
@@ -24,18 +36,6 @@
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hN2NiMGExU3djRjBJbU5Kel9Gc1NIZmpaX2RiVnpENUEyNjA0NE0yTG5UcGo2NE5LM1ZiVXRZSGpUeFNsOVE?oc=5",
       "thumbnail": "",
       "published": "Tue, 12 Apr 2022 00:26:30 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "ROBLOX BREAK IN 3 (STORY) IS REAL - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUVVMU1hJeDhaVnh6TlJKdi1Rb0poYTBGRGFJcDAzM0xtX3Q3bzFJUGs1SmZsYklabFlXdUZQckRLbFRTdzRIdktRbTZIT0J3cmRMWjdpNmYxZXBvTXJjdUdzclQ0cWpXWTFrV3NqOA?oc=5",
-      "thumbnail": "",
-      "published": "Sun, 06 Dec 2026 17:21:59 GMT"
     },
     {
       "platform": "TikTok",
@@ -52,6 +52,18 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
+      "title": "TikTok Support - TikTok Support",
+      "source": "TikTok Support",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdTd3UUYyS21CYzVCVklYWDQwSjBUY2NoTmhmMmZVQjVFWXNUSUNFbGpXMS1lNk9QeDNsMmc4c2IwUmhhaGFobFpiYlYzUm9NbnBfVkZJNVctTXpaOGQ0bzlkOHBxQUpKX1VYajNaNDNKUHlKUWhwYUhoYi01Rzh3MnBqV2o?oc=5",
+      "thumbnail": "",
+      "published": "Thu, 03 Oct 2024 18:44:57 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
       "title": "Personal life story #AfricanAmbassador #viral #Views - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
@@ -60,6 +72,18 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UcEl3OXE5d3l1YWE3cEUzbEs3ak80QnRlVERiWUFxVV9GTG9hcUVYdTVnbFRKQVpCb2VPT3drZkpfTVhmOXlXVFRmWlRUR2tEaWx0T3hJRVFOUDZmZDhlZUtEMC1Za1hzc0R6Ukxucw?oc=5",
       "thumbnail": "",
       "published": "Fri, 14 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Up to 30% Commission: Turn Your Network and Traffic into Earnings with TikTok - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cDZNY1VnekRldWtKY25MMDFoUUVDZXFTY1N5MW4xZ1Q1X0R4VC1ZMThPYmZYOG9JWjdUXzRjbW5BdTl4RDZsdlhlaE9VNEtCa3F2eS1NMFg3RTA?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 27 May 2026 18:20:35 GMT"
     },
     {
       "platform": "TikTok",
@@ -76,62 +100,38 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "#truelifestory #ghanatiktok🇬🇭 #tiktokviral - TikTok",
+      "title": "Based on true life story 😩💔💙 #afroblueries #viral #foryou - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkY29WLXJjN1RxclA5ZmJfWWc0azlMRDNqMUt2UFpySjRZSTFKNkFfNHRxSllDcjRkTm1WOUQ1ZjIxZWxOZURjTmsxdnBiZVdNcHd3SmZqckY2U2c4cUswQ3g4SEVmUGdqWXlTaw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55cUd3d0IydnNEMkgwMGJuM1A4bVF2MmRmT2xFclBUa0RsUnhxRVFmUlZYZktOV3dfNVdqSUJYbHVUNi1KMW96aGZzWVpHZ3FEcUtZczVCT29Nd0hFMkZRUmpGUEU4U3ZnTlgtb3pTVQ?oc=5",
       "thumbnail": "",
-      "published": "Wed, 02 Dec 2026 04:39:14 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "True story #viral #life #tattoo #funny - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NNlE5dVpPLWpGalNEQTdXZ1ZpU3NFRUEwbEVoU3o0TWZYc2ZsTlBrdmVFVjNPZG1rZE4zdlhseDRCRTEtNkRrZEhkWXppNWNBbmRrZEp1dmdoanFGQ2VrT1pWZXV1cmJ2VTZxMjR6TjBzOWN1VjhhZl9n?oc=5",
-      "thumbnail": "",
-      "published": "Mon, 01 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Song titled: real life story 🥺#fypシ゚viral🖤tiktok☆♡🦋myvideo #fypシ゚viral🖤tiktok☆♡🦋 #crying24ghcomedy2🤪 #crying24ghcomedy2🤪 #ghanatiktokers🇬🇭🇬🇭",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMUJZUy0zdFNfbFM1R2o4UTg4eVJJME5xNGluRi1sZmdyc2swOHJ6YkRLdHlqYXdVZWRkUmVTRDBRc2N0QlRNZGhEeEstWlAxNUFHaXlzZ1Z6MXRaWFRGV1hfNEFWVGcwZ29VY3hn?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 22 Jul 2026 07:00:00 GMT"
+      "published": "Sun, 12 Jul 2026 07:00:00 GMT"
     },
     {
       "platform": "TikTok",
       "category": "挑战",
-      "title": "TikTok - Make Your Day - TikTok",
+      "title": "TikTok One Creative Suite - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "连续剧结构 + 悬念",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOZ254UW5sU3FrTlJYSWg3a3ZLMGthckMwQzJudF9iand6NFFQVlRjRnBWdHBmR0h5eWs5R1B6dnIxUERfNkpj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pa1NPTmlpaGNDX1d2a3dGWmwyUkVxdXRERGljdE43MWZ2QW1HVVlIcFlMMWg4TnpvMTd1N0luM2h1RGpIM1VvakU3S0NJTDlSQ3hXNmlNeGRqY2l1TTV0RGZhUQ?oc=5",
       "thumbnail": "",
-      "published": "Thu, 25 Sep 2025 18:24:44 GMT"
+      "published": "Wed, 13 May 2026 13:22:32 GMT"
     },
     {
       "platform": "TikTok",
       "category": "挑战",
-      "title": "TikTok One: Your one-stop destination for TikTok's creative solutions. - TikTok",
+      "title": "ALPHABET CHALLENGE 🗣️🔠😂 #viral #fyp #comedy #challenge #trending - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "连续剧结构 + 悬念",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNeENtdE5TRl9xRDRfVFZ5eDBZTTdmbS1mTEtQY0NPNzZ0YkxiZWlXZ2ZhaWF1V1ZGOUdEbWlZMUo2cjdpVHh3MENhTGp2TmhzdEdhdkt3VmZiSTlRSUU4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90YUp2UTN6TldhLVkzRFVIY0tTaU5QcEFjdGItUDh3R1Z5QWJFcjNlLVVJdDJ2UUVPWWtGWmVPMlctZFpPRjhjeW45a0Y0VnFyTU1YNGR4XzNER211Y3IxU21KUmlXemc?oc=5",
       "thumbnail": "",
-      "published": "Mon, 23 Sep 2024 08:13:13 GMT"
+      "published": "Sat, 05 Dec 2026 18:41:23 GMT"
     }
   ],
   "china_top10": [
@@ -234,7 +234,7 @@
     {
       "platform": "快手",
       "category": "真实生活",
-      "title": "KuaiShou English Website - 快手",
+      "title": "EnglishWebsite - 快手",
       "source": "快手",
       "signal": "近期公开网页/RSS提及",
       "why": "人物关系 + 真实记录",
@@ -311,6 +311,10 @@
     }
   ],
   "archive": [
+    {
+      "label": "2026-12-08 日报",
+      "url": "archive/2026/12/2026-12-08.json"
+    },
     {
       "label": "2026-12-07 日报",
       "url": "archive/2026/12/2026-12-07.json"
