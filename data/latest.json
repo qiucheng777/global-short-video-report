@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 05:50",
+  "updated_at": "2026-12-09 02:57",
   "kpis": {
     "top_category": "生活反差",
     "top_category_note": "按当日公开趋势信号出现频次",
@@ -16,8 +16,8 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "How TikTok recommends content - TikTok",
-      "source": "TikTok",
+      "title": "How TikTok recommends content - TikTok Support",
+      "source": "TikTok Support",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
@@ -40,6 +40,66 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
+      "title": "7 years ago today, my greatest contribution to the internet. Happy Ray Day😂😂😂 - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91UktmWk5mY2VzU1ZhTXlkbFdweXFydWZnOG45aWFRZTNhVUx0VnYxQ3dJZS1XRmRnMWRTRjlRRUFQMEVsMXRmNU5mRGJpVkRCYVBTRHZBeEMzcGFJVTRnYzE4QTZRRFNVN2M4cUVFUQ?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 08 Dec 2026 21:36:53 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "today’s weird return is…..#businessowner #funny #shop - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yYmktV2RfMVVPTWZUckh2eUxpNTZYNTlXaWhJMEw1Nnh6SVFta2lFNEdwZTVnc056bGZDTTN5Q0hlS0VXWnVQdXpKZXQ3Z2daTU5SclhuMUU1MU56M3ZZWnA4T194R1I4bG1IYmxCRGNYNDV0TUE?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 08 Dec 2026 19:29:28 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "The chemistry is undeniable - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Q2Jya2J5N3hycGtBeXREcnR1VUl4R2NTUzVfTFNUNWlnX0NJNElBcTQzNzh6T01LNWw5ZV9JWkxJX1BueThaOWdvUnFhbDZtMlJhQmxqeUhqMnUweDZQcDFUQ0JKdVR0?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 08 Dec 2026 17:28:11 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Anthony Mackie knows ball 😂 #avengers #captainamerica #doomsday #anthonymackie #marvelstudios - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFOXBLMTVrZUFoZ0RmS0x4bzdGTFNqMGNmS25oc0ZNbjY1MkhmaXpTQjFGdzNSOFQ2VTRWcU56OVJDSF90NFpjeTdMNjVvUlA0SHdwaF96UDFkTHRLU1lIQWpB?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 08 Dec 2026 17:00:40 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "pov: life happens 😂💔 #funny #viral #comedy - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NaW9vTjZkc1hWVHJnVlJHTWh1U2cyQWNEdmtJOHpya29XX2dIc0Q5UVBFejFqZmJHSXphUzNPR0pFOEU0X1lCM2F6LWRiOUthQUs3RkdjSUpWelhsVVBRbG12Wi1hVldKb3hDZllJX21pZmM?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 17 Dec 2025 08:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
       "title": "He has 60 SECONDS to change his life! 😱 Telling your story is the most important skill for success in life. It helps you go viral, win clien",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
@@ -48,66 +108,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bHcxTlNIenBjMVo2ZzRZSWtYWDBSaklqYmh0YXNVUzNCdW9SRmlud0NSdzBrdHhhTThqUmRobkxNVXJRYXZlQklQTmN6UW5RcGU0SWJ4TzZBUjNNcnZZc3c3elpTODBHN2dqWnZR?oc=5",
       "thumbnail": "",
       "published": "Fri, 27 Nov 2026 17:46:34 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "TikTok Support - TikTok Support",
-      "source": "TikTok Support",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdTd3UUYyS21CYzVCVklYWDQwSjBUY2NoTmhmMmZVQjVFWXNUSUNFbGpXMS1lNk9QeDNsMmc4c2IwUmhhaGFobFpiYlYzUm9NbnBfVkZJNVctTXpaOGQ0bzlkOHBxQUpKX1VYajNaNDNKUHlKUWhwYUhoYi01Rzh3MnBqV2o?oc=5",
-      "thumbnail": "",
-      "published": "Thu, 03 Oct 2024 18:44:57 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Personal life story #AfricanAmbassador #viral #Views - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UcEl3OXE5d3l1YWE3cEUzbEs3ak80QnRlVERiWUFxVV9GTG9hcUVYdTVnbFRKQVpCb2VPT3drZkpfTVhmOXlXVFRmWlRUR2tEaWx0T3hJRVFOUDZmZDhlZUtEMC1Za1hzc0R6Ukxucw?oc=5",
-      "thumbnail": "",
-      "published": "Fri, 14 Mar 2025 07:00:00 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Up to 30% Commission: Turn Your Network and Traffic into Earnings with TikTok - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cDZNY1VnekRldWtKY25MMDFoUUVDZXFTY1N5MW4xZ1Q1X0R4VC1ZMThPYmZYOG9JWjdUXzRjbW5BdTl4RDZsdlhlaE9VNEtCa3F2eS1NMFg3RTA?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 27 May 2026 18:20:35 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Note:this is a true life story😭😂😫#fyp #viral #porkiyor - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WThvSVQweFhPSWtCMlhoemtyb1l5ZkdSa09LQllIaEVmQWRta2RiSGp6S09EWDZ4aTFkc1drTW9NQ211ajVMcUlpd3JKRU9ybkMxTGt2WmtOUmtZTnJqZS1CRk1yMkVSTXc?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 22 Feb 2023 08:00:00 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Based on true life story 😩💔💙 #afroblueries #viral #foryou - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55cUd3d0IydnNEMkgwMGJuM1A4bVF2MmRmT2xFclBUa0RsUnhxRVFmUlZYZktOV3dfNVdqSUJYbHVUNi1KMW96aGZzWVpHZ3FEcUtZczVCT29Nd0hFMkZRUmpGUEU4U3ZnTlgtb3pTVQ?oc=5",
-      "thumbnail": "",
-      "published": "Sun, 12 Jul 2026 07:00:00 GMT"
     },
     {
       "platform": "TikTok",
@@ -124,14 +124,14 @@
     {
       "platform": "TikTok",
       "category": "挑战",
-      "title": "ALPHABET CHALLENGE 🗣️🔠😂 #viral #fyp #comedy #challenge #trending - TikTok",
-      "source": "TikTok",
+      "title": "TikTok Shop: Free Shipping on Clothing, Beauty & More - TikTok Shop",
+      "source": "TikTok Shop",
       "signal": "近期公开网页/RSS提及",
       "why": "连续剧结构 + 悬念",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90YUp2UTN6TldhLVkzRFVIY0tTaU5QcEFjdGItUDh3R1Z5QWJFcjNlLVVJdDJ2UUVPWWtGWmVPMlctZFpPRjhjeW45a0Y0VnFyTU1YNGR4XzNER211Y3IxU21KUmlXemc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1IdDI3RVlxRFBMdDNwVjY5OGlxUmRoeDBSa244R013eWV5Y2ZvT1R2X1RPMndpLVhKLUE1R3BETQ?oc=5",
       "thumbnail": "",
-      "published": "Sat, 05 Dec 2026 18:41:23 GMT"
+      "published": "Fri, 13 Feb 2026 04:05:55 GMT"
     }
   ],
   "china_top10": [
@@ -174,18 +174,6 @@
     {
       "platform": "抖音",
       "category": "AI效率",
-      "title": "iielevenlabs能说中文吗 - 抖音",
-      "source": "抖音",
-      "signal": "近期公开网页/RSS提及",
-      "why": "痛点明确 + 工作流演示",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qc1NYQm9wSjVWOHlxc0JRZHlQUXd2b0JaU2xYbS1tSXd5S01JMUllNjZ6TF9LUGJZeWxTWEdHOE5lQ1hheWg1eWNRQTR6ZmZkNHlqZzMwZHhCbkJILUE?oc=5",
-      "thumbnail": "",
-      "published": "Thu, 11 Apr 2024 07:00:00 GMT"
-    },
-    {
-      "platform": "抖音",
-      "category": "AI效率",
       "title": "ai3d材质素材怎么导入 - 抖音",
       "source": "抖音",
       "signal": "近期公开网页/RSS提及",
@@ -198,14 +186,50 @@
     {
       "platform": "抖音",
       "category": "AI效率",
-      "title": "如何调用自定义模型的api - 抖音",
+      "title": "smart-v8使用教程 - 抖音",
       "source": "抖音",
       "signal": "近期公开网页/RSS提及",
       "why": "痛点明确 + 工作流演示",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82bGZ1bWhNdjlvYmw0aFJtU29Vakk0Y1NoSnFJM3BEV29NUlFEc3oxLURBV3lHaDJjUnN0Q2hXeTFyLW9WQ1B2alBWSzZLQ243NHgzVm1GdWxfN2k0Nmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tdHBMak9EVnc0OVpvWERPMTdneFhvRWZtLXlRVVVGdFU4Z0ZrZG9BTTljUHRTNVJzdHJVS29tWklhU05qTjJRNEhhbTFTVDJ0UTJvc0Nyd2dvOXZZbEE?oc=5",
       "thumbnail": "",
-      "published": "Tue, 14 Nov 2023 08:00:00 GMT"
+      "published": "Sun, 05 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "uipath自动开票机器人流程图 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53SjVMbFBMLXROS0lPT1VydkZRWmpkdmU0U3JVeVZpajU5M3pDMkpESTF3cTBzcjZFS3NhbDQzTlFBLWhtT2ppck9WTXdnODhjT2ZteUZzdlJjMWlCU1E?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 27 Mar 2024 07:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "香橙派可安装ubuntu - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EZ1dCc2dUUjBBN1VtV21QZVdmVFVlSTdWNUFRelhIVUM2U1RXRkpveVFOMWZpM3YwbGw1bkNEcUJKc3BXZHlucjJGR3JReU5qWE1vZXZvRW5XYkFpYlE?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 26 Dec 2023 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "AI效率",
+      "title": "华为怎么安装tinder - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WVVY2VjdwUWFZRlhTUXBGano0dDVZZlI2bWNZTk9FcGtiSU50bWY0Y0JyVjExVzJGX2lHLWd4MEJyX19PRW52dlhIaElLYjB4UU1jWWRXX3dtLUpkV2c?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 20 Sep 2023 08:13:44 GMT"
     },
     {
       "platform": "抖音",
@@ -230,30 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ET0JzLUE1T25YNUxDWlc4ay1WZ2gtV3JETmV1b1Z4WkotZC0zNS10QmppSGNNWGVVOE00QmRjbHNEXzA?oc=5",
       "thumbnail": "",
       "published": "Wed, 26 Jun 2024 19:07:40 GMT"
-    },
-    {
-      "platform": "快手",
-      "category": "真实生活",
-      "title": "EnglishWebsite - 快手",
-      "source": "快手",
-      "signal": "近期公开网页/RSS提及",
-      "why": "人物关系 + 真实记录",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE90Z3UwV0N6QVYwNTRoRXZjVE12ZnBKWnNka1RZZzIwSU5YNVFYZUVDX1kzUkpidVhxYTBwRzRULUU?oc=5",
-      "thumbnail": "",
-      "published": "Fri, 06 Nov 2020 06:56:38 GMT"
-    },
-    {
-      "platform": "B站",
-      "category": "知识科普",
-      "title": "88集带英文字幕科普系列Brainpop_哔哩哔哩 - Bilibili",
-      "source": "Bilibili",
-      "signal": "近期公开网页/RSS提及",
-      "why": "反常识 + 高信息密度",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Da3pRc0ZLRjBmSWpoRU5vc3ZzN0xXS3JWWmM3YVVBdGdHNmtEVzBGM01YQlpJNTl3VDEwZlkwa0kxeWYtbVBYdTQ0RkhOSWs2NTJieXpKYw?oc=5",
-      "thumbnail": "",
-      "published": "Sun, 01 May 2022 07:00:00 GMT"
     }
   ],
   "ideas": [
@@ -311,6 +311,10 @@
     }
   ],
   "archive": [
+    {
+      "label": "2026-12-09 日报",
+      "url": "archive/2026/12/2026-12-09.json"
+    },
     {
       "label": "2026-12-08 日报",
       "url": "archive/2026/12/2026-12-08.json"
