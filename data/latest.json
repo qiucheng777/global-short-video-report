@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 09:27",
+  "updated_at": "2026-12-12 09:24",
   "kpis": {
     "top_category": "生活反差",
     "top_category_note": "按当日公开趋势信号出现频次",
@@ -16,6 +16,18 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
+      "title": "Make Your Day - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9pTlItRG9UU3FBUWxzQVVFZE1RRU9sWnJmUFp3aXlBMTRzS25OamE0T3hJNV81ckZDclBqYkFCcw?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 04 Jul 2018 09:21:37 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
       "title": "TikTok Next 2027 Trend Report | TikTok for Business - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
@@ -28,8 +40,8 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "How TikTok recommends content - TikTok",
-      "source": "TikTok",
+      "title": "How TikTok recommends content - TikTok Support",
+      "source": "TikTok Support",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
@@ -52,14 +64,26 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "TikTok Shop UK: Free Shipping on Clothing, Beauty & More - TikTok",
+      "title": "Just bowling 👠👠 - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5qRnRsaTBZQVJGVmV6VWJ1aHNqV012eTdfcjFLZ1VuMkY0ZHlhTTNpbzhQRVRlNE1uRExNb1EtVQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JOU14ay1YNEh5bXRiSFVaUE5LVzR1R1V2a1l5dzlqVWhQTjg0bzdMaU4wWWRacTRjZmZBcG1va1NFaFBzVU1LR3h3bTQ0eDZoaW5yekxsbElld2RJYmRQVWhpT245RkEwdXNJZXNHOGRZc0E2?oc=5",
       "thumbnail": "",
-      "published": "Fri, 13 Feb 2026 02:52:09 GMT"
+      "published": "Sat, 12 Dec 2026 03:19:18 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Go london Go - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85T3ZFT0w1QzdSSzBtc1F0N2M4dVZ0aGdZQkIxR3BIcWVxODlyVjk3ZnYtRjZEZmpvNUFKSlQwSmNZazI0V28xcy1nYl9KckcwVlZTbDN2RHpYYjdwMUppQ0N0dG5pZ3dDZEM5UFM0TEp6RDlKNEE?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 11 Dec 2026 21:09:25 GMT"
     },
     {
       "platform": "TikTok",
@@ -76,50 +100,14 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "That's one way to clear your history. The Best Man Holiday, streaming now on Prime Video. - TikTok",
+      "title": "KANGAROO - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dUNsSVVFdVVJdzFwTURFbzlOQV9ER3VrT3NJSUp5el94d2JRN2tkdXQwZnBFWVFtMHlPODlPaHdCZENjU1NvWVVRekxwUXNyVWNnVVI3dmswUDBiRGhNRjRQaGktenpmUFFkc1dEWmRxZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ENXRtSzdKeTZsRjFpMGR2OXdLODlzd3hPeF9zcjN0X282UnlTM0plZUpXVDk0M1BYNkN1TlRjRlJsMndteG90SWVKaHVmcW5mZm82cVJyQlJLdkF4d1h1OXlUWDBIeVN5QWFkNEN2YTQ?oc=5",
       "thumbnail": "",
-      "published": "Thu, 10 Dec 2026 23:00:03 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Up to 30% Commission: Turn Your Network and Traffic into Earnings with TikTok - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cDZNY1VnekRldWtKY25MMDFoUUVDZXFTY1N5MW4xZ1Q1X0R4VC1ZMThPYmZYOG9JWjdUXzRjbW5BdTl4RDZsdlhlaE9VNEtCa3F2eS1NMFg3RTA?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 27 May 2026 18:20:35 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "TikTok for Business Case Studies | Marketing & Advertising Success Stories - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfbE16NFdfeVFtaVF2WEotY1RyZGk0RGpXVW00T3NHM25DbERLS0R5Mlc0bVluNmRCaTQyN1ZpaE9ucjFrb3dvS0Q5c1V3YktwWi05a1dSTmUtUQ?oc=5",
-      "thumbnail": "",
-      "published": "Thu, 19 Sep 2024 15:30:45 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "挑战",
-      "title": "OSB - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "连续剧结构 + 悬念",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uVVVpSGwzZDhQUFNpQkt1dHdlZkp2MlpPSmJCNHBYWk51UmE4ejBTcXRDZXJjWHNJaWk0Qm1KTTdKWFdxX29jX2Z5MVhXV0dGWjVsc3MtT3R6blgyWFI0TkxQUXhiY1U?oc=5",
-      "thumbnail": "",
-      "published": "Tue, 08 Dec 2026 00:53:33 GMT"
+      "published": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
       "platform": "TikTok",
@@ -132,6 +120,18 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pa1NPTmlpaGNDX1d2a3dGWmwyUkVxdXRERGljdE43MWZ2QW1HVVlIcFlMMWg4TnpvMTd1N0luM2h1RGpIM1VvakU3S0NJTDlSQ3hXNmlNeGRqY2l1TTV0RGZhUQ?oc=5",
       "thumbnail": "",
       "published": "Wed, 13 May 2026 13:22:32 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "挑战",
+      "title": "TikTok Shop: Free Shipping on Clothing, Beauty & More - TikTok Shop",
+      "source": "TikTok Shop",
+      "signal": "近期公开网页/RSS提及",
+      "why": "连续剧结构 + 悬念",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1IdDI3RVlxRFBMdDNwVjY5OGlxUmRoeDBSa244R013eWV5Y2ZvT1R2X1RPMndpLVhKLUE1R3BETQ?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 13 Feb 2026 04:05:55 GMT"
     }
   ],
   "china_top10": [
@@ -209,6 +209,18 @@
     },
     {
       "platform": "抖音",
+      "category": "AI效率",
+      "title": "google nest mini教程 - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "痛点明确 + 工作流演示",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWXVVRGhsYTZYME9LdkNERUZqbURTUDM5Y0FrNWRIZmdaYkplbkZLTmlpZDlMeDR2SEQ2Z3FhRVhNemN3MnlPUWJyQV9RdHFIbGVocVpsdzQ3aU5MZmc?oc=5",
+      "thumbnail": "",
+      "published": "Thu, 01 Jan 2026 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
       "category": "情绪共鸣",
       "title": "15根意大利面搭高塔方法 - 抖音",
       "source": "抖音",
@@ -230,18 +242,6 @@
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE90Z3UwV0N6QVYwNTRoRXZjVE12ZnBKWnNka1RZZzIwSU5YNVFYZUVDX1kzUkpidVhxYTBwRzRULUU?oc=5",
       "thumbnail": "",
       "published": "Fri, 06 Nov 2020 06:56:38 GMT"
-    },
-    {
-      "platform": "B站",
-      "category": "知识科普",
-      "title": "国家地理儿童科普节目 【Weird But True! 奇怪但真实！】1-3季 英文字幕_哔哩哔哩 - Bilibili",
-      "source": "Bilibili",
-      "signal": "近期公开网页/RSS提及",
-      "why": "反常识 + 高信息密度",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xMnNiV0tSRFVYeEhDU2UxaVpKR2ZMYVZFM2ZYb0MtbDlodm1nNHFTbDgwUE9zTGdvSUtMU0hfdkZ5Qm83MkREYThNUW9rLUpPMlBKLXZJSQ?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 11 Jan 2023 08:00:00 GMT"
     },
     {
       "platform": "B站",
@@ -311,6 +311,10 @@
     }
   ],
   "archive": [
+    {
+      "label": "2026-12-12 日报",
+      "url": "archive/2026/12/2026-12-12.json"
+    },
     {
       "label": "2026-12-11 日报",
       "url": "archive/2026/12/2026-12-11.json"
