@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:24",
+  "updated_at": "2026-12-13 08:06",
   "kpis": {
     "top_category": "生活反差",
     "top_category_note": "按当日公开趋势信号出现频次",
@@ -13,18 +13,6 @@
     "其他平台仍使用公开网页和 RSS 趋势信号；无法核验时明确标注，不冒充平台官方全量排行榜。"
   ],
   "global_top10": [
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "Make Your Day - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9pTlItRG9UU3FBUWxzQVVFZE1RRU9sWnJmUFp3aXlBMTRzS25OamE0T3hJNV81ckZDclBqYkFCcw?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 04 Jul 2018 09:21:37 GMT"
-    },
     {
       "platform": "TikTok",
       "category": "生活反差",
@@ -64,26 +52,50 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "Just bowling 👠👠 - TikTok",
+      "title": "@ADÉLA wanted to follow in @miley’s footsteps and become the next Hannah Montana 🥹 #FallonTonight #TonightShow #ADELA #MileyCyrus #HannahMon",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JOU14ay1YNEh5bXRiSFVaUE5LVzR1R1V2a1l5dzlqVWhQTjg0bzdMaU4wWWRacTRjZmZBcG1va1NFaFBzVU1LR3h3bTQ0eDZoaW5yekxsbElld2RJYmRQVWhpT245RkEwdXNJZXNHOGRZc0E2?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYeHBOXzFIVlBuVXQ0VEIwbWQtaFlIWHhiallXVk5Nb3E0OU5SV1gzTmxrYnA1ZExub2dnTHNNOTJmQXBYZGM0ZC1yWVRZVnhfbTNxMDlTNld3djNHSFRBUGlyckdzYmRtVXhRSlRtV0g?oc=5",
       "thumbnail": "",
-      "published": "Sat, 12 Dec 2026 03:19:18 GMT"
+      "published": "Sat, 12 Dec 2026 20:04:35 GMT"
     },
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "Go london Go - TikTok",
+      "title": "Vacation villa tour! 🎀💌#vlogmas #mustique #vacation #christmas #hous... - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
       "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85T3ZFT0w1QzdSSzBtc1F0N2M4dVZ0aGdZQkIxR3BIcWVxODlyVjk3ZnYtRjZEZmpvNUFKSlQwSmNZazI0V28xcy1nYl9KckcwVlZTbDN2RHpYYjdwMUppQ0N0dG5pZ3dDZEM5UFM0TEp6RDlKNEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkXzVtQ1BvUERSVXNYVWNJbU1idE12bE5nXzVaWFItY2lQdFNoNHA5NTVPaWl1VmlzZU5ya0VybXBETjBZTkRGanIySTRFQl9uUllGcnU3eFRBV0ZNVmctRnR3b2VDeVpHYnRyNVhB?oc=5",
       "thumbnail": "",
-      "published": "Fri, 11 Dec 2026 21:09:25 GMT"
+      "published": "Sun, 13 Dec 2026 00:27:59 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "“Do you have a direct line to my mother?!” 😂 #jesseeisenberg #thedebut #juliannemoore #a24 #drewbarrymore - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tV1NtR3BaakRNUHpFTUpBU2tpWnZBUzlOaU5qejJoVnpJUUJPbFhxVHBUNjQ2RHJNcy1FMVM0X3BhYWdEUFdWOTg4dU9mX3RUU290N0xmcDVNdmV2VVRTa3BnOVJvX19KMkFnQWdRWlpTZUpzU1JadHhR?oc=5",
+      "thumbnail": "",
+      "published": "Fri, 11 Dec 2026 17:32:47 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "In honor of my husband’s birthday, that we’re observing today because he was busy on the actual day, I decided to run the infamous lobster t",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yTFBfOGpUT3QxbU5DZWhVbFhENDY3Z2lsdXM1Q0M4VzJCa2p6OFlPalBMMjBrSGdDWHpkaVZHdTI2UmEwS3ZLczhFT3l3MG1pU0U5T21BZzdWLXFGMWpRM1hnYWtSeng3X3pCY2VYajc0SFZDUmlNaDlzcw?oc=5",
+      "thumbnail": "",
+      "published": "Sat, 12 Dec 2026 20:55:32 GMT"
     },
     {
       "platform": "TikTok",
@@ -99,15 +111,15 @@
     },
     {
       "platform": "TikTok",
-      "category": "生活反差",
-      "title": "KANGAROO - TikTok",
+      "category": "挑战",
+      "title": "i would NEVER leave bro😭✌️ #fyp #foryoupage #viral #trend #trending - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
+      "why": "连续剧结构 + 悬念",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ENXRtSzdKeTZsRjFpMGR2OXdLODlzd3hPeF9zcjN0X282UnlTM0plZUpXVDk0M1BYNkN1TlRjRlJsMndteG90SWVKaHVmcW5mZm82cVJyQlJLdkF4d1h1OXlUWDBIeVN5QWFkNEN2YTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVdnVzMloyNm5OUS0xOWM0ZHFEcE9VWllvRFVEUnYzNXVLX1NRd2lsdU9YSHRWcDRFSHlKdVFBUm9NLU00dGwyR3ppQldraHVJNzcyUFhXc0JULXRpWkN2czhUTkhxSDQ2ZW4yeDM5TnE?oc=5",
       "thumbnail": "",
-      "published": "Thu, 01 Oct 2026 07:00:00 GMT"
+      "published": "Fri, 11 Dec 2026 22:58:43 GMT"
     },
     {
       "platform": "TikTok",
@@ -120,18 +132,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pa1NPTmlpaGNDX1d2a3dGWmwyUkVxdXRERGljdE43MWZ2QW1HVVlIcFlMMWg4TnpvMTd1N0luM2h1RGpIM1VvakU3S0NJTDlSQ3hXNmlNeGRqY2l1TTV0RGZhUQ?oc=5",
       "thumbnail": "",
       "published": "Wed, 13 May 2026 13:22:32 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "挑战",
-      "title": "TikTok Shop: Free Shipping on Clothing, Beauty & More - TikTok Shop",
-      "source": "TikTok Shop",
-      "signal": "近期公开网页/RSS提及",
-      "why": "连续剧结构 + 悬念",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1IdDI3RVlxRFBMdDNwVjY5OGlxUmRoeDBSa244R013eWV5Y2ZvT1R2X1RPMndpLVhKLUE1R3BETQ?oc=5",
-      "thumbnail": "",
-      "published": "Fri, 13 Feb 2026 04:05:55 GMT"
     }
   ],
   "china_top10": [
@@ -158,18 +158,6 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuMGVneDRUNUR2UWRpNVdZcG9fU25venEwVThfMWh5YlpmRU1uaFRNODdEYVFhMEJwV2U0MlczN0VlY2c?oc=5",
       "thumbnail": "",
       "published": "Thu, 26 Aug 2021 11:30:49 GMT"
-    },
-    {
-      "platform": "抖音",
-      "category": "AI效率",
-      "title": "Veo3切玻璃提示词教程 - 抖音",
-      "source": "抖音",
-      "signal": "近期公开网页/RSS提及",
-      "why": "痛点明确 + 工作流演示",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BVkhFeHJCc1hlV1hTUnU5Yml5YkxObDFrX01KMV8yRVNseG5vb1RWV2N3UlVqMjI5RzVZaWg1Q2pKeGs1bjdIOEM3QXJ5aFBJVndwTmc4bVVsOG9talE?oc=5",
-      "thumbnail": "",
-      "published": "Mon, 23 Jun 2025 08:31:33 GMT"
     },
     {
       "platform": "抖音",
@@ -234,7 +222,7 @@
     {
       "platform": "快手",
       "category": "真实生活",
-      "title": "KuaiShou English Website - 快手",
+      "title": "EnglishWebsite - 快手",
       "source": "快手",
       "signal": "近期公开网页/RSS提及",
       "why": "人物关系 + 真实记录",
@@ -254,6 +242,18 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mR2Q5LWphaXlPV2tSOFFRWFhSb0gxcGNZNFJqQzFkUXVuU1k4MWpvSWJNNXZMNW1xaHRDeEVhSnF2V1JTdHUyekRscklUcDVoMUFPblZ6QQ?oc=5",
       "thumbnail": "",
       "published": "Thu, 02 Jan 2020 08:00:00 GMT"
+    },
+    {
+      "platform": "B站",
+      "category": "知识科普",
+      "title": "【设备科普】融合爵士吉他手Shawn lane设备音色全解析（多p）_哔哩哔哩 - Bilibili",
+      "source": "Bilibili",
+      "signal": "近期公开网页/RSS提及",
+      "why": "反常识 + 高信息密度",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1waHpsOHNWZ3owcV9Tb2VWNWIzd28zOFNPajl4aEZRR3poNFczbUhVQUpQWXBZNmZoc0l6SXI0am1LWUl0dUxBSG41RW1mNGl0ZW00amdkcw?oc=5",
+      "thumbnail": "",
+      "published": "Thu, 03 Apr 2025 07:00:00 GMT"
     }
   ],
   "ideas": [
@@ -311,6 +311,10 @@
     }
   ],
   "archive": [
+    {
+      "label": "2026-12-13 日报",
+      "url": "archive/2026/12/2026-12-13.json"
+    },
     {
       "label": "2026-12-12 日报",
       "url": "archive/2026/12/2026-12-12.json"
