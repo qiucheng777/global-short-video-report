@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 20:29",
+  "updated_at": "2026-12-20 20:38",
   "kpis": {
     "top_category": "生活反差",
     "top_category_note": "按当日公开趋势信号出现频次",
@@ -13,30 +13,6 @@
     "其他平台仍使用公开网页和 RSS 趋势信号；无法核验时明确标注，不冒充平台官方全量排行榜。"
   ],
   "global_top10": [
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "frosting gate | alix earle - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1UTZwaFBKekd6VFM0STBIS3RISU5WV1IwWTRReWR2Zmh3OTZIR3BJZ1I3eUh3RVVlMTNZXzBUaWRTUTc1aXpuMVQyOWxYMG9rYlFHcWttT2NTdW8wdm15YVRjUlpiS0RBSlV3?oc=5",
-      "thumbnail": "",
-      "published": "Thu, 17 Dec 2026 16:52:04 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "TikTok Symphony - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LT1ZqVXdXOVhvd1pjZ3d2ZnVKMXlmTHB3WThOaWN5VUFKRWlucDZPSzVGWHRYVzRUWFZTYjc0ZjdBazEwQzZwYlhreUF5ZjB2eUJHOUtWdkxFQQ?oc=5",
-      "thumbnail": "",
-      "published": "Wed, 13 May 2026 08:29:43 GMT"
-    },
     {
       "platform": "TikTok",
       "category": "生活反差",
@@ -64,18 +40,6 @@
     {
       "platform": "TikTok",
       "category": "生活反差",
-      "title": "TikTok Symphony Creative Studio - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mRWVBV0c1NFJJaHJPWF9nRUdvWXcwMTAxREJXb01KV21TT29RTzBYNlR4MTFKcnI4ZFd0R0ZDYi1ySEVUWEg0OUVlUmV2YWhKU0NnMVFuZEZMUnBGQjZKZ1JuTmQ?oc=5",
-      "thumbnail": "",
-      "published": "Sat, 08 Feb 2025 05:45:24 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
       "title": "Create a TikTok account - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
@@ -84,18 +48,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wSUV0RXJJNEl1UmlEa3Y5WmF0RklFZ0dYeGhOVXM4ZnpJNDJFSURPTkljVGc1c1U1SndoN1V1N1Q3d3EwendLMGxUcFF2YmVMU2RNQU1Hd0FRMWhLT25mT3Bfc2RaSDdrUXVqOU9CTDRPT3Y1Y0YxSg?oc=5",
       "thumbnail": "",
       "published": "Sun, 22 Nov 2020 15:46:33 GMT"
-    },
-    {
-      "platform": "TikTok",
-      "category": "生活反差",
-      "title": "“He’s like a ballerina!” 🤯 #NBA #basketball #NBAhighlights #JaMorant - TikTok",
-      "source": "TikTok",
-      "signal": "近期公开网页/RSS提及",
-      "why": "真实感 + 文化差异",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrcEsxbVdYNlQ1bEdJeXc2dC1lLXRMazdCR3NiY2gxS09pcF9PcV82ZV9vRzdXVXllT0JGRHVTbWhxeGxvbEhMaVN6WjI1RTRWc3VieHFOQzdING9BVnp0MjN2OA?oc=5",
-      "thumbnail": "",
-      "published": "Fri, 18 Dec 2026 15:17:49 GMT"
     },
     {
       "platform": "TikTok",
@@ -111,15 +63,51 @@
     },
     {
       "platform": "TikTok",
-      "category": "挑战",
-      "title": "#momo #모모 - TikTok",
+      "category": "生活反差",
+      "title": "TikTok Support - TikTok",
       "source": "TikTok",
       "signal": "近期公开网页/RSS提及",
-      "why": "连续剧结构 + 悬念",
+      "why": "真实感 + 文化差异",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rejV4RXdUelJNa0MzSlFaOU92N01HczZHV3UtbHJ6S0F0UjQwZU43RERHSlpQM2REWFBBTkZUZXdodlhvcUEzc09mTW1RMHBiY3VPWVE1bzduTW8weWE2V2N2ME4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xekNUU0ljMTZMcjktQi1kZzNNZXF2cnVqWm9nYWFQVkpmTkRzWUdSNDI1aU04VjJTREdKS3pJVmJsNnpBRkp6UU9oRjFWQVZScktiUXE0SmZRMzBQQ2lYd09YdXdrNDlTZ3hjWGR2SzdPUi1j?oc=5",
       "thumbnail": "",
-      "published": "Fri, 18 Dec 2026 10:00:18 GMT"
+      "published": "Sun, 22 Nov 2020 13:04:34 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "How to sell on TikTok Shop: A step-by-step seller guide - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xcndQSXFRQy1lNk00amk5YWlYZ2xvMlZTeGFWakRHV2VnbFFFVUVXQks3WFFQaGVQellOODNPSXZTai1rTWNseUV4WkVGMl82Yzdv?oc=5",
+      "thumbnail": "",
+      "published": "Mon, 16 Mar 2026 21:24:57 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Watch full interview with @jeriq on Youtube, link in bio…….. #fyp #fypシ #fypage #whattowatch #trending #viral #viralvideos #jeriq #jeriqtheh",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GS1l3ZjZCMXI0d3V5c1R5aVRhMkdfSWtnSmRTU3NqNzAtV2stb3FwcFdOZ1hCQkNKbWFNREZvcjFucTFZdkg4Tk9wQ2VsOVdmLUplXzhlMkJhbEwtVldCYTFRMDd1bTA2RGViZ05pMA?oc=5",
+      "thumbnail": "",
+      "published": "Tue, 25 Mar 2025 07:00:00 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "生活反差",
+      "title": "Note:this is a true life story😭😂😫#fyp #viral #porkiyor - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "真实感 + 文化差异",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3WThvSVQweFhPSWtCMlhoemtyb1l5ZkdSa09LQllIaEVmQWRta2RiSGp6S09EWDZ4aTFkc1drTW9NQ211ajVMcUlpd3JKRU9ybkMxTGt2WmtOUmtZTnJqZS1CRk1yMkVSTXc?oc=5",
+      "thumbnail": "",
+      "published": "Wed, 22 Feb 2023 08:00:00 GMT"
     },
     {
       "platform": "TikTok",
@@ -132,6 +120,18 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pa1NPTmlpaGNDX1d2a3dGWmwyUkVxdXRERGljdE43MWZ2QW1HVVlIcFlMMWg4TnpvMTd1N0luM2h1RGpIM1VvakU3S0NJTDlSQ3hXNmlNeGRqY2l1TTV0RGZhUQ?oc=5",
       "thumbnail": "",
       "published": "Wed, 13 May 2026 13:22:32 GMT"
+    },
+    {
+      "platform": "TikTok",
+      "category": "挑战",
+      "title": "TikTok for Business | Marketing & Advertising on TikTok - TikTok",
+      "source": "TikTok",
+      "signal": "近期公开网页/RSS提及",
+      "why": "连续剧结构 + 悬念",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sS0sydHRLaDh6OVpUWEN0bXp3WXZMRzB4REFyX3U1WEYtOUdsVmVzQTJaOXV1cmU3Ym1IQURMVDlpeTU0aVpBZHlB?oc=5",
+      "thumbnail": "",
+      "published": "Mon, 16 Sep 2024 01:49:39 GMT"
     }
   ],
   "china_top10": [
@@ -222,14 +222,26 @@
     {
       "platform": "抖音",
       "category": "AI效率",
-      "title": "DALL.e3全身像提示词 是什么 - 抖音",
+      "title": "mikrotik路由能装什么插件 - 抖音",
       "source": "抖音",
       "signal": "近期公开网页/RSS提及",
       "why": "痛点明确 + 工作流演示",
       "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vdFNkbG9PUDU2Y19fazVEa3ZjZkJGaXZEVlpRTHdiVDRzRDE1WWt0NVRHZlV0WWFoUnhaREpyb1FUaUoyU1BwTUlVS3llY3BXekdxcnpDb25RWjZja3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vTWNDZThua0JXN3NtTE5ScjBaNmdsQklOWUs5ZVFHYktyT2lsUHVfT1c2d3dwVjFXV050TnpfM1RobENnREdTYnh5RHFiOERydmY5ZU9RUVNxVmxKdGc?oc=5",
       "thumbnail": "",
-      "published": "Fri, 03 Nov 2023 15:27:18 GMT"
+      "published": "Tue, 07 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "platform": "抖音",
+      "category": "情绪共鸣",
+      "title": "“你是否会慢慢感觉自己越来越不容易生气了”#情绪短片#氛围感#in - 抖音",
+      "source": "抖音",
+      "signal": "近期公开网页/RSS提及",
+      "why": "强代入 + 留白",
+      "hook": "先展示结果，再解释过程",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tRlM2NjBCUkFVME13NE53eV83VFZQMFp4eG1TYUFMR2tBaEZ3czhWZVhFT0VNV3ZNekZxUS1rZ2ZfbnFidzF5SGN2aHBpZElGcGJZT3FqOFJPQkdSUGNHRlNB?oc=5",
+      "thumbnail": "",
+      "published": "Sat, 19 Dec 2026 22:16:17 GMT"
     },
     {
       "platform": "快手",
@@ -242,18 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRU44TE5LLVhGd3c0Wk1NSm9VeGZYTmRlbDJFZ3RDVWhHY2hxdnEwcWxsUF8tOFNFX3NWZFRVaTdUVDlrQTFoTDUtNDVhNnlFZGUxTjRBcFJhakFRT0NWcThDdlhPUFpDRnRGTl9vWVlpQUEtVXl4QjNIcmlmQ1d2R181Yk9VN2JZNjRZNkVPWHBoWVE?oc=5",
       "thumbnail": "",
       "published": "Wed, 01 Feb 2023 08:00:00 GMT"
-    },
-    {
-      "platform": "快手",
-      "category": "真实生活",
-      "title": "EnglishWebsite - 快手",
-      "source": "快手",
-      "signal": "近期公开网页/RSS提及",
-      "why": "人物关系 + 真实记录",
-      "hook": "先展示结果，再解释过程",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE90Z3UwV0N6QVYwNTRoRXZjVE12ZnBKWnNka1RZZzIwSU5YNVFYZUVDX1kzUkpidVhxYTBwRzRULUU?oc=5",
-      "thumbnail": "",
-      "published": "Fri, 06 Nov 2020 06:56:38 GMT"
     }
   ],
   "ideas": [
@@ -311,6 +311,10 @@
     }
   ],
   "archive": [
+    {
+      "label": "2026-12-20 日报",
+      "url": "archive/2026/12/2026-12-20.json"
+    },
     {
       "label": "2026-12-19 日报",
       "url": "archive/2026/12/2026-12-19.json"
